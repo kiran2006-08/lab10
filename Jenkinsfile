@@ -16,7 +16,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-               bat 'C:\\Users\\VVCE\\AppData\\Local\\Programs\\Python\\Python314\\python.exe'
+               bat '"C:\\Users\\VVCE\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" --version'
             }
         }
 
